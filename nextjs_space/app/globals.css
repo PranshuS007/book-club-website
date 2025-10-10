@@ -1,0 +1,123 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cream-50: 250 245 235;
+    --cream-100: 245 238 220;
+    --brown-50: 245 240 235;
+    --brown-100: 235 225 215;
+    --brown-200: 215 195 170;
+    --brown-300: 185 155 125;
+    --brown-400: 145 115 85;
+    --brown-500: 115 85 60;
+    --brown-600: 95 70 50;
+    --brown-700: 75 55 40;
+    --brown-800: 60 45 35;
+    --brown-900: 45 35 28;
+    --accent: 139 69 19;
+    --accent-light: 180 100 40;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-brown-200;
+  }
+  body {
+    @apply bg-cream-50 text-brown-900 font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-libre-baskerville), serif;
+  }
+  .font-sans {
+    font-family: var(--font-open-sans), sans-serif;
+  }
+  .bg-cream-50 {
+    background-color: rgb(var(--cream-50));
+  }
+  .bg-cream-100 {
+    background-color: rgb(var(--cream-100));
+  }
+  .bg-brown-50 {
+    background-color: rgb(var(--brown-50));
+  }
+  .bg-brown-100 {
+    background-color: rgb(var(--brown-100));
+  }
+  .bg-brown-800 {
+    background-color: rgb(var(--brown-800));
+  }
+  .bg-brown-900 {
+    background-color: rgb(var(--brown-900));
+  }
+  .text-brown-600 {
+    color: rgb(var(--brown-600));
+  }
+  .text-brown-700 {
+    color: rgb(var(--brown-700));
+  }
+  .text-brown-800 {
+    color: rgb(var(--brown-800));
+  }
+  .text-brown-900 {
+    color: rgb(var(--brown-900));
+  }
+  .text-accent {
+    color: rgb(var(--accent));
+  }
+  .border-brown-200 {
+    border-color: rgb(var(--brown-200));
+  }
+  .border-brown-300 {
+    border-color: rgb(var(--brown-300));
+  }
+  .hover\:bg-brown-100:hover {
+    background-color: rgb(var(--brown-100));
+  }
+  .hover\:bg-brown-800:hover {
+    background-color: rgb(var(--brown-800));
+  }
+}
+
+/* Animation utilities */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--cream-100));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--brown-400));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--brown-500));
+}
